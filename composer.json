@@ -1,6 +1,10 @@
 {
     "name": "pushinbr/pam-psr-bridge",
     "description": "Compatibility package for pushinbr/pam-psr.",
+    "homepage": "https://pamphp.com/packages/psr/",
+    "support": {
+        "docs": "https://pamphp.com/packages/psr/"
+    },
     "type": "metapackage",
     "abandoned": "pushinbr/pam-psr",
     "license": "Apache-2.0",
